@@ -1,0 +1,4 @@
+module
+flag
+python ganesh.py --> compile interepreter
+python -m py_compile gabesh.py --> only compile
